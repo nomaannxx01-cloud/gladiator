@@ -1,0 +1,253 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.master{
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/027/171/996/small_2x/generative-ai-realistic-illustration-of-a-fierce-gladiator-attacking-running-armoured-roman-gladiator-in-combat-wielding-a-sword-charging-towards-his-enemy-photo.jpg);
+    height: 100vh;
+    /* background-color: aqua; */
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* align-items: center; */
+    /* justify-content: center; */
+}
+.main{
+    width: 100%;
+    /* height: 100vh; */
+    /* background-color: aqua; */
+    /* padding-top: 5px; */
+    display: flex;
+    /* justify-content: space-around; */
+}
+.game{
+    width: 30%;
+    display: flex;
+
+}
+.game i{
+    width: 20%;
+    font-size: 25px;
+    color: rgb(203, 0, 0);
+    margin-top: 10px;
+    margin-left: 3px;
+    /* background-color: #60f7ff; */
+    height: 30px;
+}
+.main h1{
+    color: aliceblue;
+    font-size: 40px;
+    margin-left: 20px;
+}
+.main ul{
+    width: 50%;
+    margin-top: 10px;
+    color: aliceblue;
+    /* background-color: rgb(255, 134, 134); */
+    justify-content: space-around;
+    display: flex;
+    list-style: none;
+    font-size: 22px;
+
+}
+.main ul li:hover{
+    color: rgb(31, 229, 255);
+}
+select{
+    font-size: 20px;
+    /* background-color: rgb(81, 255, 255); */
+    width: 8%;
+    height: 40px;
+    margin-top: 10px;
+    text-align: center;
+    border-radius: 10%;
+    color: rgb(0, 0, 0);
+    background-color: beige;
+}
+select:hover{
+    background-color: #f8ff2e;
+}
+.main option:hover{
+    background-color: #f8ff2e;
+}
+.menu{
+    width: 12%;
+    display: flex;
+}
+.menu h1{
+    /* width: 80; */
+    font-size: 2px;
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+.menu i{
+    /* background-color: #000000; */
+    margin-top: 13px;
+    font-size: 25px;
+    width: 100%;
+    margin-left: 5px;
+    color: #fff5f5;
+    width: 20%;
+    height: 40px;
+}
+.hero{
+     width: 35%;
+    height: 40%;
+    /* padding-top: 5px; */
+    border-radius: 10%;
+    background-color: rgb(186, 186, 186,0.5);
+    /* align-items: center; */
+    /* justify-content: center; */
+    margin-top: 240px;
+    /* border-radius: 25%; */
+    margin-left: 500px;
+    padding-top: 15px;
+    align-items: center;
+    transition: 0.3s;
+}
+.hero:hover{
+    transform: translateY(-10px);
+}
+.hero h1{
+    margin-left: 70px;
+    /* margin-top: 30px; */
+    color: aqua;
+    font-size: 45px;
+}
+.hero h3{
+    margin-left: 20px ;
+    margin-right: 10px ;
+    font-size: 25px;
+    color: aqua;
+    margin-top: 25px;
+    text-align: center;
+}
+.hero button{
+    margin-top: 25px;
+    width: 30%;
+    height: 20%;
+    color: aliceblue;
+    border-radius: 10%;
+    margin-left: 180px;
+    background-color: rgb(255, 0, 0);
+    box-sizing: border-box;
+}
+
+.hero button:hover{
+background-color: rgb(255, 122, 173);
+}
+.page2{
+    width: 100%;
+    height: 100vh;
+    padding-top: 300px;
+}
+.page2{
+    background-image: url(https://img.freepik.com/premium-photo/ancient-roman-colosseum-with-crowd_1071264-3108.jpg?w=1380);
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.content{
+    width: 35%;
+    height: 40%;
+    padding-top: 20px;
+    border-radius: 10%;
+    /* margin-top: 500px; */
+    margin-left: 500px;
+    background-color: rgba(255, 255, 255, 0.5);
+    transition: 0.3s;
+    
+}
+.content:hover{
+    transform: translateY(-10px);
+
+}
+.content h1{
+    color: hwb(0 0% 0%);
+    /* font-weight: 200; */
+
+margin-left: 30px;
+text-align: center;
+
+}
+.content h2{
+    /* color: hsl(229, 100%, 37%); */
+    color: hwb(0 0% 0%);
+
+    text-align: center;
+    margin-top: 10px;
+    /* margin-left: 100px; */
+    
+    /* color: aqua; */
+
+    
+}
+footer{
+    background-color: black;
+    height: 5vh;
+    color: #fff5f5;
+    text-align: center;
+    padding-top: 10px;
+}
+.last{
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5970e410-2a9c-478b-9fd8-9e582d85feab/dgjd721-916214d8-3200-4efe-a242-2c8287126a83.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzU5NzBlNDEwLTJhOWMtNDc4Yi05ZmQ4LTllNTgyZDg1ZmVhYlwvZGdqZDcyMS05MTYyMTRkOC0zMjAwLTRlZmUtYTI0Mi0yYzgyODcxMjZhODMuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.t4VEJS2bhKBN7Sd-aK9AsrwuHOwaR3d3iRuiNYpyxJM);
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 250px;
+    background-size: cover;
+}
+.end{
+    /* width: 40%;
+    background-color: rgb(169, 215, 255.0.5);
+    height: 50%; */
+    width: 35%;
+    height: 50%;
+    padding-top: 5px;
+    border-radius: 10%;
+    /* margin-top: 500px; */
+    margin-left: 500px;
+    background-color: rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+
+    
+}
+.end:hover{
+    transform: translateY(-10px);
+
+}
+.end h1{
+    margin-top: 20px;
+    margin-left: 40px;
+    font-weight: 200;
+    color: #60f7ff;
+}
+.end h3{
+    margin-top: 20px;
+    margin-left: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #00787e;
+    color: #60f7ff;
+    font-weight: 200;
+    font-size: 20px;
+    text-align: center;
+
+}
+.lastbtn{
+    width: 15%;
+    color: #000000;
+    height: 10%;
+    margin-left: 650px;
+    font-size: 25px;
+    border-radius: 40%;
+    margin-top: 50px;
+    background-color: rgb(88, 241, 255)
+}
+.lastbtn:hover{
+    background-color: rgb(255, 1, 1);
+}
